@@ -1,13 +1,13 @@
 {
-    "version": "0.6.36",
+    "version": "0.6.37",
     "description": "Open-source, local-first AI agent for coding and real work. BYOK models, MCP, skills, plugins, workflows, and private knowledge bases",
     "homepage": "https://www.openvetta.com",
     "license": "Apache-2.0",
     "notes": "https://github.com/ViCrack/scoop-bucket/blob/master/bucket/open-vetta.json https://github.com/vicrack/scoop-bucket",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openvetta/open-vetta/releases/download/v0.6.36/Vetta-0.6.36-win-x64.zip",
-            "hash": "4b679f306773c3e8b4338bab441acf3900aabf1e5f4c4ec4b3a8a64a6bd8e6d6"
+            "url": "https://github.com/openvetta/open-vetta/releases/download/v0.6.37/Vetta-0.6.37-win-x64.zip",
+            "hash": "127f35801485d11b1a4b9754c51a5ab108e6757ca9ceef00eb50a582343a20dd"
         }
     },
     "shortcuts": [

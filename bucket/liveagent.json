@@ -1,13 +1,13 @@
 {
-    "version": "2.0.42",
+    "version": "2.0.43",
     "description": "A fully functional AI Agent desktop client that supports Webui access and can be creatively customized and expanded!",
     "homepage": "https://github.com/Stack-Cairn/LiveAgent",
     "license": "MIT",
     "notes": "config location: C:\\Users\\<your username>\\AppData\\Local\\com.xiaofei.liveagent - https://github.com/vicrack/scoop-bucket/blob/master/bucket/liveagent.json https://github.com/vicrack/scoop-bucket",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Stack-Cairn/LiveAgent/releases/download/v2.0.42/LiveAgent-v2.0.42-Windows-x64-portable.zip",
-            "hash": "d8a7ab568880843f59eaa8363cc6613976150336814404990cdfc0a1536aa14b"
+            "url": "https://github.com/Stack-Cairn/LiveAgent/releases/download/v2.0.43/LiveAgent-v2.0.43-Windows-x64-portable.zip",
+            "hash": "d75e4eb5aae7ed3c6156a58fbfe1a4061963b744c6d0286d70d4843f4b3051f3"
         }
     },
     "shortcuts": [

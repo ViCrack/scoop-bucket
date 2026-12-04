@@ -1,13 +1,13 @@
 {
-    "version": "3.9.0-beta.5",
+    "version": "3.9.0-beta.6",
     "description": "SiYuan is a local-first personal knowledge management system, support fine-grained block-level reference and Markdown instant-render editing.",
     "homepage": "https://github.com/siyuan-note/siyuan",
     "license": {
         "identifier": "Unknown"
     },
     "depends": "7zip",
-    "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0-beta.5/siyuan-3.9.0-beta.5-win.exe#/dl.7z",
-    "hash": "03baf4d64fed461d4adfb34f49ab41601d035754a72272b95e5cb7d553a9fd00",
+    "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0-beta.6/siyuan-3.9.0-beta.6-win.exe#/dl.7z",
+    "hash": "2c478e8ec3736e553625f2aaf2a3d835a01d7600533ef7d03ec9877261c2af73",
     "pre_install": [
         "7z x \"$dir\\`$PLUGINSDIR\\*.7z\" -o\"$dir\\`$PLUGINSDIR\\siyuan\"",
         "Remove-Item -R -Path $dir\\resources",

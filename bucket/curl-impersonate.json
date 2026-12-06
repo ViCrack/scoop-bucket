@@ -1,12 +1,12 @@
 {
-    "version": "2.3.3",
+    "version": "2.4.0",
     "description": "A special build of curl for Windows that can impersonate Chrome",
     "homepage": "https://github.com/depler/curl-impersonate-win",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.3/curl-impersonate-v2.3.3.x86_64-win32.tar.gz",
-            "hash": "47a466771ac3c973f2ebb3b3f7468a4072534723ccce29ceaf243b35518084be",
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.0/curl-impersonate-v2.4.0.x86_64-win32.tar.gz",
+            "hash": "89e7f33e99dc6989017590506f098cfb546ef258f7db9b0bf90d0fe56bb89b64",
             "extract_dir": "curl-impersonate-win",
             "bin": [
                 [

@@ -1,5 +1,5 @@
 {
-    "version": "3.2.0",
+    "version": "3.3.0",
     "description": "一款专注于 Java 主流 Web 中间件的内存马快速生成工具，致力于简化安全研究人员和红队成员的工作流程，提升攻防效率",
     "homepage": "https://party.memshell.news",
     "license": "MIT",
@@ -13,8 +13,8 @@
             "java/openjdk"
         ]
     },
-    "url": "https://github.com/MemShellParty/MemShellParty/releases/download/v3.2.0/memshell-party-boot-3.2.0.jar",
-    "hash": "5a1b8f089ba858050d7595cd4475137de16403e9d962d9c47c6a913964cd0a89",
+    "url": "https://github.com/MemShellParty/MemShellParty/releases/download/v3.3.0/memshell-party-boot-3.3.0.jar",
+    "hash": "bf29933bf10878be588a880e3c9f687561ea79f5ea41d1601264d6c25ce7d58e",
     "pre_install": [
         "$batContent = @\"",
         "@echo off",

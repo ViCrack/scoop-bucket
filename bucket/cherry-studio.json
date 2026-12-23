@@ -1,5 +1,5 @@
 {
-    "version": "2.2.10",
+    "version": "2.2.11",
     "description": "Cherry Studio is a desktop client that supports for multiple LLM providers. Support deepseek-r1",
     "homepage": "https://cherry-ai.com",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "https://github.com/ViCrack/scoop-bucket/blob/master/bucket/cherry-studio.json",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-portable.exe#/dl.7z",
-            "hash": "2986a51e7aec7963a7b478c8caba1e948aa8d989a37e24572be1233b13798d86",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-x64-portable.exe#/dl.7z",
+            "hash": "bddbc53ac9d20f21c3988b074f2bf444c37195654e09b94d3f50f7430acfec9c",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"; if (!(Test-Path \"$persist_dir\\vicrack.test\")) { }",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse"

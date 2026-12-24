@@ -26,8 +26,8 @@
         }
     },
     "checkver": {
-        "url": "https://docs.altare.gg/cli",
-        "regex": "current version is \\*\\*(?<version>[\\d.]+)\\*\\*"
+        "url": "https://altare.gg/downloads/altr/latest.json",
+        "jsonpath": "$.version"
     },
     "autoupdate": {
         "architecture": {

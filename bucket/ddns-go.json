@@ -1,20 +1,20 @@
 {
-    "version": "7.0.2",
+    "version": "7.0.4",
     "description": "简单好用的DDNS。自动更新域名解析到公网IP(支持阿里云、腾讯云dnspod、Cloudflare、华为云、百度云、porkbun)",
     "homepage": "https://github.com/jeessy2/ddns-go",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jeessy2/ddns-go/releases/download/v7.0.2/ddns-go_7.0.2_windows_x86_64.zip",
-            "hash": "9686debdb4098a9adff40762adffb90d5ca397ce9a64e58221be8a3206dbcb43"
+            "url": "https://github.com/jeessy2/ddns-go/releases/download/v7.0.4/ddns-go_7.0.4_windows_x86_64.zip",
+            "hash": "8f66d968c269dbf3e7972db68ab10bdaa7327d2c03e5a90ade7553c4f414fff5"
         },
         "32bit": {
-            "url": "https://github.com/jeessy2/ddns-go/releases/download/v7.0.2/ddns-go_7.0.2_windows_i386.zip",
-            "hash": "60c9f864008b477dc4414943491f760638d8124119f7a1ce29b6d3fe9cf96f10"
+            "url": "https://github.com/jeessy2/ddns-go/releases/download/v7.0.4/ddns-go_7.0.4_windows_i386.zip",
+            "hash": "51ea428ef7f89a0ae0fd7ab56e6a484ab9410bcf19b9a6ab115e8b1bcca8f250"
         },
         "arm64": {
-            "url": "https://github.com/jeessy2/ddns-go/releases/download/v7.0.2/ddns-go_7.0.2_windows_arm64.zip",
-            "hash": "d7cbe34c28767f84e9658225244b0f4d7335e95a00f145c8f394039b35b4b87a"
+            "url": "https://github.com/jeessy2/ddns-go/releases/download/v7.0.4/ddns-go_7.0.4_windows_arm64.zip",
+            "hash": "4e882af89006ca489e7ead7505c8200e2a80daca95696464a8900058cb4f0201"
         }
     },
     "bin": "ddns-go.exe",
